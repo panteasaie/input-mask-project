@@ -1,0 +1,73 @@
+
+.inputBase {
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 24px;
+  padding: 8px 12px;
+  box-sizing: border-box;
+}
+
+
+.inputField {
+  width: 300px;
+  border: 2px solid #ff66b3;
+  border-radius: 6px;
+  background: transparent;
+  color: #333;
+  transition: all 0.2s ease;
+  position: relative;
+  z-index: 1;
+}
+.inputField:focus {
+  border-color: #ff3385;
+  box-shadow: 0 0 6px rgba(255, 102, 179, 0.4);
+}
+
+/* لایه‌ی شبح */
+.ghostLayer {
+  position: absolute;
+  inset: 2px;
+  z-index: 0;
+  pointer-events: none;
+  color: #bbb;
+  white-space: pre;
+  overflow: hidden;
+}
+ul{
+  list-style: number;
+  margin-top: 8px;
+
+}
+li{
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+li:hover{
+  background-color: #10ffeb;
+  color: #ff3385;
+}
+
+.suggestions {
+  width: 300px;                
+  margin-top: 8px;
+  border: 2px solid #66d4ff;  
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 6px 16px rgba(0,0,0,.06);
+  overflow: hidden;             
+  max-height: 300px;             
+  overflow-y: auto;
+  z-index: 5;
+}
+
+/* خود لیست */
+.suggestions-list {
+  list-style: none;
+  margin: 0;
+  padding: 4px;
+}
+
